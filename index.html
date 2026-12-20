@@ -1,63 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RACER MX 125E — Pit Bike</title>
-<meta name="description" content="RACER MX 125E — фотографии, характеристики, модификации и обслуживание питбайка.">
+<meta name="theme-color" content="#101113">
+<title>RACER MX 125E — Pitbike</title>
 <style>
-:root{--bg:#090b0a;--panel:#121714;--green:#b7f34a;--muted:#a6afa8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f7f4;font-family:Arial,Helvetica,sans-serif}
-header{position:sticky;top:0;z-index:5;background:#090b0ae8;backdrop-filter:blur(12px);border-bottom:1px solid #29312b}
-nav{max-width:1180px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-weight:900;letter-spacing:2px}.logo span{color:var(--green)}
-nav a{color:#dce4dc;text-decoration:none;margin-left:20px;font-size:13px;text-transform:uppercase;letter-spacing:1px}
-.hero{min-height:650px;display:grid;align-items:center;overflow:hidden;position:relative;background:radial-gradient(ellipse at 75% 55%,#263528 0%,#111813 35%,#090b0a 72%)}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 55%,#b7f34a0d 55.2%,transparent 55.5%);pointer-events:none}
-.wrap{width:min(1180px,calc(100% - 44px));margin:auto}
-.hero-grid{display:grid;grid-template-columns: .9fr 1.1fr;align-items:center;gap:20px;padding:70px 0}
-.eyebrow{color:var(--green);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}
-h1{font-size:clamp(48px,8vw,100px);line-height:.9;letter-spacing:-5px;margin:18px 0}
-h1 span{color:var(--green)}.lead{color:var(--muted);font-size:17px;line-height:1.7;max-width:470px}
-.btn{display:inline-block;margin-top:22px;padding:15px 22px;background:var(--green);color:#111;text-decoration:none;font-weight:900;letter-spacing:1px;text-transform:uppercase;border-radius:3px;transition:.25s}
-.btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #b7f34a38}
-.bike{width:100%;border-radius:8px;filter:drop-shadow(0 28px 30px #000b);animation:float 5s ease-in-out infinite;transition:transform .5s}
-.bike:hover{transform:scale(1.035) rotate(-1deg)}
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap');
+:root{--bg:#101113;--panel:#191b1f;--muted:#9da1a9;--text:#f4f4f2;--red:#f04438;--line:#ffffff16}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.progress{position:fixed;z-index:99;top:0;left:0;height:3px;background:var(--red);width:0}
+header{position:fixed;z-index:20;top:0;width:100%;background:#101113d9;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 25px Oswald,sans-serif;letter-spacing:1px}.brand b{color:var(--red)}nav{display:flex;gap:26px;color:#c9cbd0;font-size:13px;font-weight:700}nav a:hover{color:white}.menuBtn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
+.hero{min-height:760px;padding:150px 22px 80px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 48%,#79251d55,transparent 42%),linear-gradient(115deg,#101113 45%,#211416 100%)}.hero:after{content:"125";position:absolute;right:4%;bottom:-100px;font:700 clamp(220px,34vw,480px)/1 Oswald;color:#ffffff08;pointer-events:none}.heroInner{max-width:1180px;width:100%;margin:auto;display:grid;grid-template-columns: .9fr 1.1fr;gap:20px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--red);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.hero h1{font:700 clamp(58px,8vw,108px)/.92 Oswald;margin:20px 0}.hero h1 span{color:var(--red)}.hero p{color:#b6b8bf;line-height:1.8;max-width:450px;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:9px;font-weight:800;font-size:13px;border:1px solid var(--line);transition:.25s}.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}.heroVisual{position:relative;animation:float 5s ease-in-out infinite}.heroVisual{background:linear-gradient(145deg,#f4f4f2,#cfd1d2);border-radius:24px;padding:12px;box-shadow:0 25px 70px #0008;overflow:hidden}.heroVisual img{width:100%;max-height:520px;object-fit:contain;display:block;filter:drop-shadow(0 18px 20px #0004);mix-blend-mode:normal;border-radius:16px}.heroTag{position:absolute;right:5%;bottom:8%;background:#17191de8;border:1px solid var(--line);padding:14px 18px;border-radius:12px;font-size:12px;color:#b9bbc1}.heroTag strong{display:block;color:white;font:600 23px Oswald}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-section{padding:90px 0}.section-title{font-size:clamp(32px,5vw,56px);margin:0 0 14px;letter-spacing:-2px}.sub{color:var(--muted);line-height:1.7;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);border:1px solid #28322b;border-radius:8px;padding:25px;transition:.25s}
-.card:hover{transform:translateY(-7px);border-color:var(--green)}
-.num{color:var(--green);font-size:12px;letter-spacing:2px}.card h3{font-size:21px;margin:12px 0}.card p{color:var(--muted);line-height:1.6;margin:0}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.spec{padding:24px;background:#111713;border:1px solid #263029;border-radius:6px}
-.spec strong{display:block;color:var(--green);font-size:27px;margin-bottom:8px}.spec span{color:var(--muted);font-size:13px}
-.gallery{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
-.gallery img{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:7px;background:#151b16}
-.note{border-left:3px solid var(--green);padding:18px 22px;background:#111713;color:#c5cec6;line-height:1.7}
-footer{padding:35px 0;border-top:1px solid #273029;color:#89948b;font-size:13px}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
-@media(max-width:800px){nav{align-items:flex-start}nav a{margin:0 0 0 10px;font-size:11px}.hero-grid{grid-template-columns:1fr;padding:65px 0}.hero{min-height:auto}.grid{grid-template-columns:1fr}.specs{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}h1{letter-spacing:-3px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+section{padding:95px 22px}.wrap{max-width:1180px;margin:auto}.sectionTop{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:35px}.sectionTop h2{font:600 clamp(38px,5vw,58px)/1 Oswald;margin:12px 0 0}.sectionTop p{max-width:420px;color:var(--muted);font-size:13px;line-height:1.8}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-1px}.stat{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.stat strong{font:600 34px Oswald;color:white;display:block}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.dark{background:#151619}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:26px;background:#1b1d21;border:1px solid var(--line);border-radius:14px;transition:.25s}.feature:hover{transform:translateY(-6px);border-color:#f0443877}.feature .num{font:600 28px Oswald;color:var(--red)}.feature h3{margin:12px 0 8px;font-size:16px}.feature p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.galleryGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.photo{position:relative;overflow:hidden;border-radius:13px;background:#e9e9e7;aspect-ratio:16/10;border:1px solid var(--line);padding:0}.photo img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:normal;transition:transform .5s,filter .5s}.photo:hover img{transform:scale(1.04);filter:brightness(.94)}.photo:after{content:"ОТКРЫТЬ ФОТО ↗";position:absolute;bottom:15px;left:16px;font-size:10px;letter-spacing:1.5px;font-weight:800;opacity:0;transition:.25s}.photo:hover:after{opacity:1}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{background:transparent;color:#aaa;border:1px solid var(--line);padding:9px 14px;border-radius:30px;font-size:12px}.filter.active,.filter:hover{background:var(--red);border-color:var(--red);color:white}
+.specLayout{display:grid;grid-template-columns: .8fr 1.2fr;gap:30px}.specIntro{background:linear-gradient(145deg,#321b1c,#1b1d21);border-radius:16px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;min-height:330px}.specIntro h3{font:600 42px/1.05 Oswald;margin:15px 0}.specIntro p{color:#c2b9ba;line-height:1.7;font-size:13px}.specTable{border-top:1px solid var(--line)}.specRow{display:flex;justify-content:space-between;gap:15px;padding:16px 3px;border-bottom:1px solid var(--line);font-size:13px}.specRow span:first-child{color:var(--muted)}.specRow b{text-align:right}
+.maintenance{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.maint{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:12px;display:flex;gap:15px;align-items:flex-start}.maint i{font-style:normal;color:var(--red);font:600 24px Oswald}.maint h3{font-size:14px;margin:2px 0 6px}.maint p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+footer{padding:35px 22px;border-top:1px solid var(--line);color:#858991;font-size:12px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{font:600 20px Oswald;color:white}
+.modal{position:fixed;inset:0;background:#000e;z-index:80;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modalBox{max-width:950px;width:100%;position:relative}.modal img{width:100%;max-height:80vh;object-fit:contain}.close,.prev,.next{position:absolute;border:1px solid #ffffff44;background:#111c;color:white;border-radius:50%;width:42px;height:42px;font-size:22px}.close{right:0;top:-48px}.prev{left:10px;top:50%}.next{right:10px;top:50%}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.heroInner{grid-template-columns:1fr}.hero{padding-top:120px;min-height:auto}.heroVisual{margin-top:15px}.heroVisual img{max-height:330px}.stats{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.specLayout{grid-template-columns:1fr}.sectionTop{display:block}.galleryGrid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:65px;left:12px;right:12px;background:#191b1f;padding:20px;border:1px solid var(--line);border-radius:12px;flex-direction:column}.nav.open nav{display:flex}.menuBtn{display:block}}
+@media(max-width:520px){section{padding:70px 17px}.galleryGrid{grid-template-columns:1fr 1fr;gap:8px}.photo{aspect-ratio:1}.maintenance{grid-template-columns:1fr}.hero h1{font-size:64px}.stat{padding:17px}.stat strong{font-size:29px}}
 </style>
 </head>
 <body>
-<header><nav><div class="logo">RACER<span>.</span></div><div><a href="#about">О модели</a><a href="#specs">Характеристики</a><a href="#gallery">Галерея</a></div></nav></header>
+<div class="progress" id="progress"></div>
+<header><div class="nav" id="nav"><a class="brand" href="#home">RACER<b>.</b>MX125E</a><nav><a href="#about">О МОДЕЛИ</a><a href="#gallery">ГАЛЕРЕЯ</a><a href="#specs">ХАРАКТЕРИСТИКИ</a><a href="#care">УХОД</a></nav><button class="menuBtn" id="menuBtn">МЕНЮ ☰</button></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div><div class="eyebrow">Pit bike / MX series</div><h1>RACER<br><span>MX 125E</span></h1><p class="lead">Компактный питбайк в ярком внедорожном стиле. Изучи основные характеристики, фотографии и особенности модели.</p><a class="btn" href="#specs">Изучить модель</a></div>
-<div><img class="bike" src="https://static.mega-tehnika.ru/imgs/1/ec82e2ae0e722d05aab204d8358c21db.jpg" alt="RACER MX 125E зелёный питбайк" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><div style="display:none;padding:50px;background:#18221a;border:1px solid #354337;border-radius:8px;color:#b7f34a;text-align:center;font-size:24px;font-weight:bold">RACER MX 125E</div></div>
+<section class="hero" id="home"><div class="heroInner">
+<div><div class="eyebrow">PITBIKE • MX SERIES</div><h1>RACER<br><span>MX 125E</span></h1><p>Компактный питбайк с характером кроссового мотоцикла. На этой странице — фотографии, основные особенности, характеристики и заметки по обслуживанию.</p><div class="actions"><a class="btn primary" href="#gallery">СМОТРЕТЬ ФОТО</a><a class="btn" href="#specs">ХАРАКТЕРИСТИКИ ↓</a></div></div>
+<div class="heroVisual"><img src="https://static.insales-cdn.com/r/f11QclwkhQM/rs%3Afit%3A1000%3A0%3A1/q%3A100/plain/images/products/1/5937/2781271857/pitbayk_racer_mx125e_krasnyy.jpg%40jpg" alt="Racer MX125E, вид сбоку"><div class="heroTag"><strong>125 см³</strong>рабочий объём двигателя</div></div>
 </div></section>
-<section id="about"><div class="wrap reveal"><div class="eyebrow">01 / Overview</div><h2 class="section-title">Создан для знакомства<br>с миром мототехники</h2><p class="sub">Страница посвящена модели RACER MX 125E. Здесь собрана краткая информация, которую можно дополнить собственными фотографиями и заметками.</p>
-<div class="grid"><article class="card"><div class="num">01 — DESIGN</div><h3>Внедорожный стиль</h3><p>Компактный силуэт, высокий клиренс и характерный дизайн питбайка.</p></article><article class="card"><div class="num">02 — ENGINE</div><h3>Двигатель 125 см³</h3><p>Четырёхтактный одноцилиндровый двигатель воздушного охлаждения.</p></article><article class="card"><div class="num">03 — DETAILS</div><h3>Основные узлы</h3><p>Механическая коробка передач, дисковые тормоза и подвеска.</p></article></div></div></section>
-<section id="specs" style="background:#0d110e"><div class="wrap reveal"><div class="eyebrow">02 / Specifications</div><h2 class="section-title">Характеристики</h2><p class="sub">Значения могут отличаться в зависимости от года выпуска и комплектации — сверь их с документами именно своей модели.</p>
-<div class="specs"><div class="spec"><strong>125 см³</strong><span>Рабочий объём</span></div><div class="spec"><strong>4Т</strong><span>Тип двигателя</span></div><div class="spec"><strong>17/14"</strong><span>Колёса</span></div><div class="spec"><strong>4.6 л</strong><span>Топливный бак</span></div><div class="spec"><strong>~73 кг</strong><span>Снаряжённая масса*</span></div><div class="spec"><strong>840 мм</strong><span>Высота по седлу*</span></div><div class="spec"><strong>4</strong><span>Передачи вперёд</span></div><div class="spec"><strong>Воздух</strong><span>Охлаждение</span></div></div><p style="color:#7f8a81;font-size:12px;margin-top:15px">*Ориентировочные данные из описаний модели; проверяйте комплектацию конкретного экземпляра.</p></div></section>
-<section id="gallery"><div class="wrap reveal"><div class="eyebrow">03 / Gallery</div><h2 class="section-title">Галерея</h2><p class="sub">Фотография модели. Позже сюда можно добавить снимки своего питбайка с разных ракурсов.</p><div class="gallery"><img src="https://static.mega-tehnika.ru/imgs/1/ec82e2ae0e722d05aab204d8358c21db.jpg" alt="RACER MX 125E — вид сбоку"><img src="https://static.mega-tehnika.ru/imgs/1/ec82e2ae0e722d05aab204d8358c21db.jpg" alt="RACER MX 125E — фотография модели"></div></div></section>
-<section style="background:#0d110e"><div class="wrap reveal"><div class="eyebrow">04 / Notes</div><h2 class="section-title">Модификации<br>и обслуживание</h2><p class="sub">Добавляй сюда установленные детали, даты обслуживания и собственные заметки.</p><div class="note">Информационная страница. Использование мототехники — только в разрешённых специально оборудованных местах, с подходящей защитной экипировкой и под надзором взрослого.</div></div></section>
+<div class="wrap stats reveal"><div class="stat"><strong>125 см³</strong><span>Объём двигателя</span></div><div class="stat"><strong>4</strong><span>Передачи</span></div><div class="stat"><strong>17/14"</strong><span>Размер колёс</span></div><div class="stat"><strong>~73 кг</strong><span>Вес, зависит от версии</span></div></div>
+<section id="about"><div class="wrap"><div class="sectionTop reveal"><div><div class="eyebrow">01 / ОБЗОР</div><h2>СДЕЛАН ДЛЯ ДВИЖЕНИЯ</h2></div><p>Racer MX125E — лёгкий питбайк начального класса. Конкретная комплектация может отличаться в зависимости от года и версии.</p></div><div class="features">
+<div class="feature reveal"><div class="num">01</div><h3>Двигатель 125 см³</h3><p>Четырёхтактный одноцилиндровый двигатель с воздушным охлаждением — распространённая конфигурация этой модели.</p></div>
+<div class="feature reveal"><div class="num">02</div><h3>Механическая КПП</h3><p>Четырёхступенчатая коробка передач и ручное сцепление.</p></div>
+<div class="feature reveal"><div class="num">03</div><h3>Подвеска и тормоза</h3><p>Телескопическая передняя вилка, задний моноамортизатор и дисковые тормоза.</p></div>
+</div></div></section>
+<section class="dark" id="gallery"><div class="wrap"><div class="sectionTop reveal"><div><div class="eyebrow">02 / ФОТОГРАФИИ</div><h2>ГАЛЕРЕЯ</h2></div><p>Нажми на фотографию, чтобы открыть её крупно. Переключай снимки стрелками или клавишами клавиатуры.</p></div>
+<div class="filters reveal"><button class="filter active" data-filter="all">ВСЕ ФОТО</button><button class="filter" data-filter="views">РАКУРСЫ</button><button class="filter" data-filter="detail">ДЕТАЛИ</button></div>
+<div class="galleryGrid" id="galleryGrid">
+<button class="photo reveal" data-kind="views"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080i647386.jpg" alt="Racer MX125E сбоку"></button>
+<button class="photo reveal" data-kind="views"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080g412994.jpg" alt="Racer MX125E боковой ракурс"></button>
+<button class="photo reveal" data-kind="views"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080g412989.jpg" alt="Racer MX125E спереди"></button>
+<button class="photo reveal" data-kind="views"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080g412980.jpg" alt="Racer MX125E с другого ракурса"></button>
+<button class="photo reveal" data-kind="views"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080g413005.jpg" alt="Racer MX125E вид спереди"></button>
+<button class="photo reveal" data-kind="detail"><img src="https://cdn.universalmotors.ru/motorcycles/racer/motorcycle-racer-mx125e-pitbike-db37/1052959932241-sx1920x1080g413001.jpg" alt="Двигатель Racer MX125E крупным планом"></button>
+</div><p style="font-size:11px;color:#858991;margin-top:18px">Фотографии модели для демонстрации. Источник изображений: каталог Universal Motors; это не личные фотографии конкретного экземпляра.</p>
+</div></section>
+<section id="specs"><div class="wrap"><div class="sectionTop reveal"><div><div class="eyebrow">03 / ДАННЫЕ</div><h2>ХАРАКТЕРИСТИКИ</h2></div><p>Справочные параметры модели. Перед покупкой запчастей сверяй данные с документами и фактической комплектацией своего питбайка.</p></div>
+<div class="specLayout"><div class="specIntro reveal"><div><div class="eyebrow">RACER / MX SERIES</div><h3>ТЕХНИКА<br>В ДЕТАЛЯХ</h3><p>У разных партий и модификаций могут быть отличия по двигателю, подвеске и размерам.</p></div><a class="btn" href="#gallery">К ФОТОГАЛЕРЕЕ ↗</a></div>
+<div class="specTable reveal"><div class="specRow"><span>Тип</span><b>Питбайк</b></div><div class="specRow"><span>Двигатель</span><b>4-тактный, 125 см³</b></div><div class="specRow"><span>Охлаждение</span><b>Воздушное</b></div><div class="specRow"><span>Коробка передач</span><b>Механическая, 4 ступени</b></div><div class="specRow"><span>Запуск</span><b>Электростартер / кикстартер</b></div><div class="specRow"><span>Колёса</span><b>17″ спереди / 14″ сзади</b></div><div class="specRow"><span>Тормоза</span><b>Дисковые, передний и задний</b></div><div class="specRow"><span>Вес</span><b>Около 73 кг (версия зависит)</b></div></div></div></div></section>
+<section class="dark" id="care"><div class="wrap"><div class="sectionTop reveal"><div><div class="eyebrow">04 / ОБСЛУЖИВАНИЕ</div><h2>УХОД ЗА ПИТБАЙКОМ</h2></div><p>Небольшой список пунктов, которые полезно регулярно проверять вместе со взрослым или специалистом.</p></div><div class="maintenance">
+<div class="maint reveal"><i>01</i><div><h3>Цепь</h3><p>Проверять чистоту, смазку и правильное натяжение по руководству.</p></div></div>
+<div class="maint reveal"><i>02</i><div><h3>Воздушный фильтр</h3><p>Следить за чистотой и обслуживать по инструкции производителя.</p></div></div>
+<div class="maint reveal"><i>03</i><div><h3>Крепёж</h3><p>Периодически проверять состояние креплений; важные работы поручать механику.</p></div></div>
+<div class="maint reveal"><i>04</i><div><h3>Тормоза и шины</h3><p>Перед использованием проверять их состояние. Не ездить при неисправностях.</p></div></div>
+</div></div></section>
 </main>
-<footer><div class="wrap">RACER MX 125E · Неофициальная информационная страница · Фото: Mega-Technika</div></footer>
+<footer><div class="foot"><div><b>RACER.MX125E</b><div style="margin-top:7px">Личный информационный проект о питбайке</div></div><div>© 2026 • Неофициальная фан-страница модели</div><a href="#home">НАВЕРХ ↑</a></div></footer>
+<div class="modal" id="modal"><div class="modalBox"><button class="close" id="close">×</button><button class="prev" id="prev">‹</button><img id="modalImg" alt="Увеличенное фото"><button class="next" id="next">›</button></div></div>
 <script>
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const photos=$$('.photo img');let current=0;
+function showPhoto(i){current=(i+photos.length)%photos.length;$('#modalImg').src=photos[current].src;$('#modal').classList.add('open')}
+photos.forEach((img,i)=>img.parentElement.addEventListener('click',()=>showPhoto(i)));
+$('#close').onclick=()=>$('#modal').classList.remove('open');$('#prev').onclick=()=>showPhoto(current-1);$('#next').onclick=()=>showPhoto(current+1);
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')$('#modal').classList.remove('open')});
+document.addEventListener('keydown',e=>{if(!$('#modal').classList.contains('open'))return;if(e.key==='Escape')$('#modal').classList.remove('open');if(e.key==='ArrowRight')showPhoto(current+1);if(e.key==='ArrowLeft')showPhoto(current-1)});
+$$('.filter').forEach(btn=>btn.onclick=()=>{$$('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');$$('.photo').forEach(card=>card.style.display=btn.dataset.filter==='all'||card.dataset.kind===btn.dataset.filter?'block':'none')});
+$('#menuBtn').onclick=()=>$('#nav').classList.toggle('open');$$('nav a').forEach(a=>a.onclick=()=>$('#nav').classList.remove('open'));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(el=>observer.observe(el));
+window.addEventListener('scroll',()=>{let max=document.documentElement.scrollHeight-innerHeight;$('#progress').style.width=(max>0?scrollY/max*100:0)+'%'});
 </script>
 </body></html>
